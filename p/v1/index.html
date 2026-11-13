@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aucun script ni ressource externe : la position (après #) ne quitte jamais ce téléphone. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Position partagée · SafeCopilote</title>
+<link rel="stylesheet" href="/commun/style.css">
+</head>
+<body>
+<main>
+  <div class="marque">SafeCopilote</div>
+  <div class="carte" id="valide" hidden>
+    <h1>Position partagée</h1>
+    <p>Quelqu'un vous a envoyé une position.</p>
+    <a class="bouton principal" id="ouvrir" href="#">Y aller avec SafeCopilote</a>
+    <a class="bouton secondaire" id="osm" href="#" rel="noreferrer">Voir sur la carte (OpenStreetMap)</a>
+    <a class="bouton secondaire" id="geo" href="#">Ouvrir dans une autre application</a>
+    <p class="code" id="coord"></p>
+  </div>
+  <div class="carte" id="invalide" hidden>
+    <h1>Lien incomplet</h1>
+    <p>Ce lien de position est incomplet ou abîmé. Demandez à la personne de vous le renvoyer.</p>
+  </div>
+</main>
+<script src="/commun/position.js"></script>
+</body>
+</html>

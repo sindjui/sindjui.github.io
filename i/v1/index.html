@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aucun script ni ressource externe : le code d'invitation (après #) ne quitte jamais ce téléphone. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>Invitation SafeCopilote</title>
+<link rel="stylesheet" href="/commun/style.css">
+</head>
+<body>
+<main>
+  <div class="marque">SafeCopilote</div>
+  <div class="carte" id="valide" hidden>
+    <h1 id="titre">Vous avez été choisi comme personne de confiance</h1>
+    <p>Vous recevrez ses SOS par SMS (avec sa position) et, plus tard, ses trajets partagés.</p>
+    <p>Touchez le bouton : SafeCopilote s'ouvre et vous demande d'accepter.</p>
+    <a class="bouton principal" id="ouvrir" href="#">Ouvrir dans SafeCopilote</a>
+    <a class="bouton secondaire" id="ouvrir2" href="#">Le bouton ne marche pas ? Essayer ce lien</a>
+    <button class="bouton secondaire" id="copier" type="button">Copier le code d'invitation</button>
+    <p id="copie" hidden>Code copié : collez-le dans un message et partagez ce message vers SafeCopilote.</p>
+  </div>
+  <div class="carte" id="invalide" hidden>
+    <h1>Lien incomplet</h1>
+    <p>Ce lien d'invitation est incomplet ou abîmé. Demandez à la personne de vous le renvoyer.</p>
+  </div>
+</main>
+<script src="/commun/invitation.js"></script>
+</body>
+</html>

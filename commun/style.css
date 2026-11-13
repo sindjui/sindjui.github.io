@@ -1,0 +1,19 @@
+/* Pages relais SafeCopilote : aucune police ni ressource externe. */
+:root { --fond: #f6f7f8; --carte: #ffffff; --texte: #17191b; --doux: #4b5258; --bleu: #1a5fc4; --jaune: #ffb800; }
+@media (prefers-color-scheme: dark) {
+  :root { --fond: #121416; --carte: #1e2124; --texte: #f1f3f4; --doux: #b0b6bb; --bleu: #8ab4f8; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--texte);
+  font: 17px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 520px; margin: 0 auto; padding: 24px 16px 40px; }
+.carte { background: var(--carte); border-radius: 18px; padding: 20px 18px; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+h1 { font-size: 22px; margin: 0 0 10px; }
+p { margin: 8px 0; color: var(--doux); }
+.bouton { display: block; width: 100%; margin-top: 14px; padding: 14px 16px; border: 0; border-radius: 26px;
+  font: inherit; font-weight: 700; text-align: center; text-decoration: none; cursor: pointer; }
+.principal { background: var(--jaune); color: #17191b; }
+.secondaire { background: transparent; color: var(--bleu); border: 1px solid currentColor; }
+.code { word-break: break-all; font: 13px/1.4 ui-monospace, Consolas, monospace; color: var(--doux); }
+.marque { font-weight: 700; color: var(--bleu); margin-bottom: 14px; }
+[hidden] { display: none !important; }
